@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Teacher Dashboard</h2>
+
+<h3>Create Assignment</h3>
+<input type="text" id="assignmentTitle" placeholder="Assignment Title">
+<button onclick="createAssignment()">Post</button>
+
+<h3>Submissions</h3>
+<div id="submissionList"></div>
+
+<script src="script.js"></script>
+<script>
+loadSubmissions();
+</script>
+</body>
+</html>
+assignments = [
+  { id: 1, title: "HTML Project" }
+]
+
+submissions = [
+  { assignmentId: 1, student: "Jagan", answer: "My HTML file", grade: null }
+]
